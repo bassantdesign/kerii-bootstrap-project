@@ -1,0 +1,365 @@
+:root{
+    --main-color: #e65f78;
+}
+body, html{
+    scroll-behavior: smooth;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: "Montserrat", sans-serif;
+}
+body {
+    font-family: "Nunito Sans", sans-serif;
+}
+::selection {
+    background-color: rgba(166, 175, 189, 0.3);
+}
+.setting{
+    position: fixed;
+    top: 30%;
+    left: 0;
+    background-color: #333;
+    padding: 5px 10px;
+    border-radius: 0 5px 5px 0;
+    font-size: 20px;
+    cursor: pointer;
+}
+.setting-up{
+    position: fixed;
+    width: 2.2rem;
+    height: 2.2rem;
+    bottom: 2%;
+    right: 1%;
+    background-color: var(--main-color);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.scroll{
+    width: 30px;
+    height: 50px;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+    animation: bounce 1s linear infinite;
+}
+.scroll::after {
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 10px;
+    background-color: #fff;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 1px;
+}
+@keyframes bounce{
+    0% {
+        bottom: 30px;
+    }
+    50% {
+        bottom: 60px;
+    }
+    100% {
+        bottom: 30px;
+    }
+}
+/* START NAV SECTION */
+.navbar-nav .nav-link.active, .navbar-nav .show>.nav-link{
+    color: var(--main-color);
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link:hover {
+    color: var(--main-color);
+    font-weight: 700;
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover{
+    color: var(--main-color);
+}
+/* START NAV SECTION */
+
+#home .home-section{
+    background-image: url(../images/header-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#home .home-content .w-500{
+    max-width: 500px;
+}
+#home .download{
+    border: 3px solid #fff;
+    padding: 15px 20px;
+    border-radius: 50px;
+}
+#home a{
+    color: #fff;
+}
+#home a:hover{
+    background-color: #fff;
+    color: #000;
+}
+#home .home-content h1::after{
+    content: "";
+    animation-name: movieText;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+}
+@keyframes movieText{
+    1%{content: "K|"}
+    2%{content: "Ke|"}
+    3%{content: "Ker|"}
+    4%{content: "Kerri|"}
+    5%{content: "Kerri |"}
+    6%{content: "Kerri  D|"}
+    7%{content: "Kerri  De|"}
+    8%{content: "Kerri  Deo|"}
+    9%{content: "Kerri  Deo.|"}
+    10%{content: "Kerri  Deo.|"}
+    11%{content: "Kerri  Deo.|"}
+    12%{content: "Kerri  Deo.|"}
+    13%{content: "Kerri  Deo|"}
+    14%{content: "Kerri  De|"}
+    15%{content: "Kerri  D|"}
+    16%{content: "Kerri  |"}
+    17%{content: "Kerri|"}
+    18%{content: "Kerr|"}
+    19%{content: "Ker|"}
+    20%{content: "Ke|"}
+    21%{content: "K|"}
+    22%{content: " |"}
+    23%{content: " A|"}
+    24%{content: "A G|"}
+    25%{content: "A Gr|"}
+    26%{content: "A Gra|"}
+    27%{content: "A Grap|"}
+    28%{content: "A Graph|"}
+    29%{content: "A Graphi|"}
+    30%{content: "A Graphic|"}
+    31%{content: "A Graphic |"}
+    32%{content: "A Graphic D|"}
+    33%{content: "A Graphic De|"}
+    34%{content: "A Graphic Des|"}
+    35%{content: "A Graphic Desi|"}
+    36%{content: "A Graphic Desig|"}
+    37%{content: "A Graphic Design|"}
+    38%{content: "A Graphic Designe|"}
+    39%{content: "A Graphic Designer|"}
+    40%{content: "A Graphic Designer|"}
+    41%{content: "A Graphic Designer|"}
+    42%{content: "A Graphic Designer|"}
+    43%{content: "A Graphic Designe|"}
+    44%{content: "A Graphic Design|"}
+    45%{content: "A Graphic Desig|"}
+    46%{content: "A Graphic Desi|"}
+    47%{content: "A Graphic Des|"}
+    48%{content: "A Graphic De|"}
+    49%{content: "A Graphic D|"}
+    50%{content: "A Graphic |"}
+    51%{content: "A Graphic|"}
+    52%{content: "A Graphi|"}
+    53%{content: "A Graph|"}
+    54%{content: "A Grap|"}
+    55%{content: "A Gra|"}
+    56%{content: "A Gr|"}
+    57%{content: "A G|"}
+    58%{content: "A |"}
+    59%{content: "A P|"}
+    60%{content: "A Ph|"}
+    61%{content: "A Pho|"}
+    62%{content: "A Phot|"}
+    63%{content: "A Photo|"}
+    64%{content: "A Photog|"}
+    65%{content: "A Photogr|"}
+    66%{content: "A Photogra|"}
+    67%{content: "A Photograp|"}
+    68%{content: "A Photograph|"}
+    69%{content: "A Photographe|"}
+    70%{content: "A Photographer|"}
+    71%{content: "A Photographer|"}
+    72%{content: "A Photographer|"}
+    73%{content: "A Photographer|"}
+    74%{content: "A Photographe|"}
+    75%{content: "A Photograph|"}
+    76%{content: "A Photograp|"}
+    77%{content: "A Photogra|"}
+    78%{content: "A Photog|"}
+    79%{content: "A Photo|"}
+    80%{content: "A Phot|"}
+    81%{content: "A Pho|"}
+    82%{content: "A Ph|"}
+    83%{content: "A P|"}
+    84%{content: "A |"}
+    85%{content: "A|"}
+    86%{content: "|"}
+}
+/* START ABOUT SECTION */
+#about .about-content span{
+    color: var(--main-color);
+}
+#about .about-content .icon{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 2px solid #d4d4d4;
+    transition: all 0.3s;
+}
+#about .about-content .icon a{
+    color: #000;
+    transition: all 0.3s;
+}
+#about .about-content .icon a:hover{
+    color: var(--main-color);
+}
+#about .about-content .icon:hover{
+    border-color: var(--main-color);
+}
+/* END ABOUT SECTION */
+
+/* START service SECTION */
+#service{
+    background-color: #F8F9FA;
+}
+.service-item i{
+    color: var(--main-color);
+}
+.service-item h3::after{
+    content: "";
+    width: 20%;
+    height: 2px;
+    position: absolute;
+    background-color: var(--main-color);
+    bottom: -0.8rem;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all 0.3s;
+}
+.service-item:hover h3::after{
+    width: 30%;
+}
+.section-header .w-500{
+    max-width: 500px;
+}
+/* END service SECTION */
+
+/* START HIRE-ME SECTION */
+#hire-me .btn-custom{
+    background-color: var(--main-color);
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+#hire-me .btn-custom:hover{
+    background-color: rgb(121, 54, 66);
+}
+/* END HIRE-ME SECTION */
+
+/* START CLIENT SECTION */
+#client {
+    background-color: #F8F9FA;
+}
+.carousel-item .item .w-500{
+    max-width: 500px;
+}
+.carousel-item .item i{
+    color: var(--main-color);
+}
+.carousel-indicators [data-bs-target] {
+    all: unset;
+    width: 15px;
+    height: 5px;
+    background-color: var(--main-color);
+    opacity: 0.6;
+    cursor: pointer;
+    margin: 0 3px;
+    border-radius: 50px;
+    transition: all 0.5s;
+}
+.carousel-indicators .active {
+    opacity: 1;
+    width: 25px;
+}
+/* END CLIENT SECTION */
+
+/* START portfolio SECTION */
+#portfolio .nav-pills .nav-link{
+    color: #000;
+    padding: 5px 15px;
+    border-radius: 50px;
+}
+#portfolio .nav-pills .nav-link:hover{
+    color: #fff;
+    background-color: var(--main-color);
+}
+#portfolio .nav-pills .nav-link.active, #portfolio .nav-pills .show>.nav-link{
+    color: #fff;
+    background-color: var(--main-color);
+}
+#portfolio .image{
+    cursor: pointer;
+}
+#portfolio .image .layer{
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    opacity: 0;
+    transition: all 0.5s 0.3s;
+}
+#portfolio .image:hover .layer{
+    opacity: 1;
+}
+#portfolio .image .text{
+    position: absolute;
+    top: 150%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+    transition: all 0.5s 0.2s;
+}
+#portfolio .image:hover .text {
+    top: 50%;
+}
+#portfolio .image:hover img{
+    transform: scale(1.2);
+}
+#portfolio .image img {
+    transition: 0.5s;
+}
+/* END portfolio SECTION */
+
+/* START BLOG SECTION */
+#blog{
+    background-color: #F8F9FA;
+}
+#blog .blog-header span{
+    color: var(--main-color);
+}
+/* END BLOG SECTION */
+
+/* START CONTACT SECTION */
+#contact .contact-header i{
+    color: var(--main-color);
+}
+#contact .custom-btn{
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: all 0.3s;
+    border: none;
+}
+#contact .custom-btn:hover{
+    background-color: rgb(121, 54, 66);
+}
+/* END CONTACT SECTION */
